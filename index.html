@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171715">
+  <meta name="description" content="Maison Barber, une expérience de barbier contemporaine à Genève. Site de démonstration.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MAISON BARBER — Démonstration commerciale">
+  <meta property="og:description" content="Concept fictif de barbershop haut de gamme à Genève. Site vitrine de démonstration.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" as="image" href="images/hero-barbershop.webp">
+  <title>MAISON BARBER — L'art du détail à Genève</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="demo-banner">CONCEPT FICTIF · DÉMONSTRATION COMMERCIALE · AUCUNE RÉSERVATION RÉELLE</div>
+  <header class="site-header" id="haut">
+    <div class="header-inner container">
+      <a class="brand" href="#haut" aria-label="Maison Barber, accueil"><span class="brand-mark">M<span>B</span></span><span class="brand-text">MAISON<br><strong>BARBER</strong></span></a>
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="navigation" id="navigation" aria-label="Navigation principale">
+        <a href="#maison">La maison</a><a href="#savoir-faire">Tarifs</a><a href="#equipe">L'équipe</a><a href="#galerie">Galerie</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="#reservation">Prendre rendez-vous <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="Fauteuils de barbier noirs et dorés dans un salon élégant"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="eyebrow light"><span class="eyebrow-line"></span> GENÈVE · DEPUIS 2018</p>
+        <h1 id="hero-title">L'art du détail.<br><em>Le plaisir du temps.</em></h1>
+        <p class="hero-description">Un lieu à part, pensé pour ceux qui apprécient le geste juste, les belles matières et le temps que l'on prend pour soi.</p>
+        <div class="hero-actions"><a class="button button-cream" href="#savoir-faire">Voir les tarifs <span aria-hidden="true">↗</span></a><a class="text-link light-link" href="#reservation">Réserver (démo) <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="hero-bottom container"><span>COIFFURE · BARBE · RITUEL</span><span>46°12′ N / 6°08′ E</span><a href="#maison" aria-label="Défiler vers la présentation">SCROLL <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+    <section class="intro section-pad" id="maison" aria-labelledby="intro-title">
+      <div class="container intro-grid">
+        <div class="intro-visual reveal"><img src="images/salon.webp" alt="Fauteuil et miroir dans un barbershop, photographie d'ambiance" loading="lazy" decoding="async" width="1000" height="667"><div class="image-caption">01 / L'ESPRIT MAISON BARBER</div></div>
+        <div class="intro-copy reveal"><p class="eyebrow"><span class="eyebrow-line"></span> NOTRE PHILOSOPHIE</p><h2 id="intro-title">Plus qu'une coupe.<br><em>Un moment à soi.</em></h2><p>Au cœur de Genève, MAISON BARBER réinvente le rendez-vous chez le barbier. Ici, chaque détail compte : un accueil sincère, un diagnostic précis et un savoir-faire sans compromis.</p><p>Dans un décor où le caractère rencontre la simplicité, on vient autant pour le résultat que pour la parenthèse.</p><a class="text-link" href="#savoir-faire">Explorer notre savoir-faire <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="statement" aria-label="Notre signature"><div class="container"><p class="statement-small">LA SIGNATURE MAISON BARBER</p><p class="statement-quote">« Le style se dessine<br>dans <em>les détails.</em> »</p><span class="statement-star" aria-hidden="true">✳</span></div></section>
+
+    <section class="services section-pad" id="savoir-faire" aria-labelledby="services-title"><div class="container"><div class="section-heading reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> LA CARTE</p><h2 id="services-title">Le savoir-faire,<br><em>à votre mesure.</em></h2></div><p>Des prestations essentielles, réalisées avec précision. Chaque service inclut un moment d'échange et des conseils personnalisés.</p></div><div class="service-list reveal">
+      <article class="service-row"><span class="service-number">01</span><div><h3>Coupe signature</h3><p>Consultation, coupe, coiffage & conseils</p></div><span class="service-duration">45 MIN</span><strong>CHF 55</strong></article>
+      <article class="service-row"><span class="service-number">02</span><div><h3>Rituel barbe</h3><p>Taille, contours, serviette chaude & soin</p></div><span class="service-duration">30 MIN</span><strong>CHF 40</strong></article>
+      <article class="service-row"><span class="service-number">03</span><div><h3>Le complet</h3><p>Coupe signature & rituel barbe</p></div><span class="service-duration">75 MIN</span><strong>CHF 85</strong></article>
+      <article class="service-row"><span class="service-number">04</span><div><h3>Coupe express</h3><p>Rafraîchissement & mise en forme</p></div><span class="service-duration">25 MIN</span><strong>CHF 38</strong></article>
+    </div><div class="services-foot"><span>Tarifs de démonstration · TVA incluse</span><a class="text-link" href="#reservation">Prendre rendez-vous <span aria-hidden="true">↗</span></a></div></div></section>
+
+    <section class="team section-pad" id="equipe" aria-labelledby="team-title"><div class="container"><div class="team-head reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> L'ESPRIT D'ÉQUIPE</p><h2 id="team-title">Des mains expertes.<br><em>Un regard singulier.</em></h2></div><p>Un collectif imaginé pour cette démonstration, autour de deux spécialités complémentaires. Les photographies montrent des gestes de barbier et ne représentent pas des employés de MAISON BARBER.</p></div><div class="team-grid"><article class="team-card reveal"><div class="team-photo"><img src="images/coupe.webp" alt="Barbier coupant les cheveux d'un client, photo d'illustration" loading="lazy" decoding="async" width="900" height="600"></div><div class="team-meta"><div><h3>L'art de la coupe</h3><p>Diagnostic, précision et coiffage</p></div><span>01</span></div></article><article class="team-card reveal"><div class="team-photo"><img src="images/barbe.webp" alt="Barbier taillant une barbe, photo d'illustration" loading="lazy" decoding="async" width="900" height="600"></div><div class="team-meta"><div><h3>Le soin de la barbe</h3><p>Contours, rituel et finition</p></div><span>02</span></div></article></div><p class="demo-note">Équipe fictive · photos d'illustration prises dans d'autres établissements.</p></div></section>
+
+    <section class="gallery section-pad" id="galerie" aria-labelledby="gallery-title"><div class="container"><div class="gallery-heading reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> L'ATMOSPHÈRE</p><h2 id="gallery-title">L'esprit de <em>la maison.</em></h2></div><span>PHOTOS D'AMBIANCE · CONCEPT FICTIF</span></div><div class="gallery-grid"><figure class="gallery-item gallery-wide reveal"><img src="images/interieur.webp" alt="Intérieur d'un barbershop avec fauteuils et miroirs, photo d'illustration" loading="lazy" decoding="async" width="1100" height="733"><figcaption>01 / LE LIEU</figcaption></figure><figure class="gallery-item reveal"><img src="images/barbe.webp" alt="Taille d'une barbe, photo d'illustration" loading="lazy" decoding="async" width="900" height="600"><figcaption>02 / LE GESTE</figcaption></figure><figure class="gallery-item reveal"><img src="images/fauteuils.webp" alt="Fauteuils de barbier dans une lumière tamisée, photo d'illustration" loading="lazy" decoding="async" width="800" height="533"><figcaption>03 / LE DÉTAIL</figcaption></figure></div></div></section>
+
+    <section class="booking" id="reservation" aria-labelledby="booking-title"><div class="container booking-grid"><div class="reveal"><p class="eyebrow light"><span class="eyebrow-line"></span> VOTRE MOMENT</p><h2 id="booking-title">Prenez le temps<br><em>de vous retrouver.</em></h2><p>Une coupe, un rituel, une pause. Votre prochain moment commence ici.</p><button class="button button-cream" id="booking-button" type="button">Demander un rendez-vous <span aria-hidden="true">↗</span></button><p class="booking-disclaimer">Démonstration : aucune réservation réelle n'est effectuée.</p></div><div class="booking-decor" aria-hidden="true"><div class="decor-circle"><span>MAISON<br><i>BARBER</i></span><small>GENÈVE · SUISSE</small></div></div></div></section>
+
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div class="contact-info reveal"><p class="eyebrow"><span class="eyebrow-line"></span> NOUS TROUVER</p><h2 id="contact-title">À bientôt<br><em>à la maison.</em></h2><p class="contact-lead">Passez nous voir au cœur de Genève. Les coordonnées ci-dessous illustrent cette démonstration.</p><div class="info-block"><span>ADRESSE FICTIVE</span><p>Rue de l'Atelier 12<br>1204 Genève, Suisse</p></div><div class="info-block"><span>CONTACT FICTIF</span><p>+41 22 000 00 00<br>bonjour@maisonbarber.example</p></div><div class="info-block"><span>HORAIRES DE DÉMONSTRATION</span><div class="hours"><div><span>Mardi – vendredi</span><span>09:00 – 19:00</span></div><div><span>Samedi</span><span>09:00 – 17:00</span></div><div><span>Dimanche – lundi</span><span>Fermé</span></div></div></div></div><div class="contact-form-wrap reveal"><p class="form-kicker">UN MOT POUR NOUS ?</p><h3>Écrivez-nous.</h3><p>Simulation locale : utilisez des informations inventées. Aucune donnée n'est envoyée ni enregistrée.</p><form id="contact-form" autocomplete="off" novalidate><div class="form-row"><label>Nom fictif<input name="name" type="text" autocomplete="off" required minlength="2" placeholder="Ex. Jean Démo"></label><label>E-mail fictif<input name="email" type="email" autocomplete="off" required placeholder="Ex. demo@example.com"></label></div><label>Sujet<select name="subject" required><option value="">Choisir un sujet</option><option>Question sur les prestations</option><option>Demande de rendez-vous</option><option>Autre demande</option></select></label><label>Votre message<textarea name="message" required minlength="10" rows="5" placeholder="Écrivez un message de test…"></textarea></label><button class="button button-dark" type="submit">Simuler l'envoi <span aria-hidden="true">↗</span></button><p class="form-status" id="form-status" role="status" aria-live="polite"></p></form></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-top"><a class="brand footer-brand" href="#haut" aria-label="Retour en haut"><span class="brand-mark">M<span>B</span></span><span class="brand-text">MAISON<br><strong>BARBER</strong></span></a><p>Le style se dessine dans les détails.<br>Genève, Suisse.</p><a class="back-top" href="#haut">Retour en haut ↑</a></div><div class="container footer-bottom"><span>© <span id="year">2026</span> MAISON BARBER · SITE DE DÉMONSTRATION</span><span>Concept fictif · Aucune donnée transmise</span></div></footer>
+  <nav class="mobile-action" aria-label="Accès rapide"><a href="#savoir-faire">Voir les tarifs</a><a href="#reservation">Réserver (démo)</a></nav>
+  <dialog id="booking-dialog" aria-labelledby="dialog-title"><button type="button" class="dialog-close" id="dialog-close" aria-label="Fermer">×</button><span class="dialog-icon" aria-hidden="true">✳</span><p class="eyebrow">DÉMONSTRATION</p><h2 id="dialog-title">Votre rendez-vous<br><em>commence ici.</em></h2><p>Ce bouton présente le parcours de réservation. Aucun créneau n'est réservé et aucune donnée n'est envoyée.</p><a class="button button-dark" href="#contact" id="dialog-contact">Voir le formulaire <span aria-hidden="true">↗</span></a></dialog>
+</body>
+</html>
